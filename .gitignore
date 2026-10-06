@@ -6,7 +6,6 @@ build/
 target/
 out/
 .idea
-.vscode
 prettierrc.js
 *.iml
 *.ipr
@@ -48,7 +47,6 @@ ui-design-system/coverage
 ui-design-system/*.tsbuildinfo
 
 ### Docker
-/.env
 docker-compose*.overide.yml
 docker/app/plugins/*.jar
 docker/app/kestra
@@ -79,3 +77,4 @@ charts/kestra-starter/charts/
 
 # Local dev server data (embedded H2, namespace files, KV) — never commit
 cli/data/
+config.bat
