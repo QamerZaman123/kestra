@@ -36,7 +36,7 @@
   },
   "scripts": {
     "generate:openapi": "openapi-ts",
-    "build": "tsdown",
+    "build": "node init && tsdown",
     "check:types": "tsc --noEmit -p tsconfig.json"
   },
   "devDependencies": {

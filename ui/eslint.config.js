@@ -128,4 +128,4 @@ export default defineConfig([
             "kestra-tokens/no-undeclared-css-token": "error",
         },
     },
-])
+]);
