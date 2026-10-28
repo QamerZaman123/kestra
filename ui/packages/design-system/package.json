@@ -1,7 +1,7 @@
 {
   "name": "@kestra-io/design-system",
   "version": "0.0.0-dev",
-  "description": "Kestra UI Design System – component abstractions over Element Plus",
+  "description": "Kestra UI Design System \u2013 component abstractions over Element Plus",
   "type": "module",
   "homepage": "https://github.com/kestra-io/kestra#readme",
   "repository": {
@@ -28,14 +28,14 @@
     "access": "public"
   },
   "scripts": {
-    "build": "tsdown",
-    "dev": "tsdown --watch",
+    "build": "node init && tsdown",
+    "dev": "node init && tsdown --watch",
     "play": "vite",
     "prepublishOnly": "npm run build",
     "storybook": "storybook dev -p 6007 --no-open",
     "test": "npm run test:lint && npm run check:types && npm run test:unit && npm run test:storybook",
-    "build:watch": "vite build --watch",
-    "build-storybook": "storybook build",
+    "build:watch": "node init && vite build --watch",
+    "build-storybook": "node init && storybook build",
     "check:types": "vue-tsc --noEmit -p tsconfig.storybook.json && vue-tsc --noEmit -p tsconfig.node.json",
     "lint": "oxlint --fix && eslint --fix",
     "test:lint": "oxlint && eslint",
